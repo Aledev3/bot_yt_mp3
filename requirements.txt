@@ -1,0 +1,16 @@
+# Dipendenze di bot_yt_mp3 (verificate 2026-12-10)
+# Installazione:  pip install -r requirements.txt
+# Serve anche ffmpeg come binario di sistema (es. `sudo apt install ffmpeg`),
+# perche' yt-dlp lo usa per estrarre l'mp3. Non e' un pacchetto pip.
+
+# Bot aiogram (bot_yt_mp3_aiogram.py) - riscritto per aiogram 3.x
+aiogram>=3.34,<4
+
+# Download/estrazione audio YouTube - sostituisce pytube (non mantenuto)
+yt-dlp>=2026.12.6
+
+# Bot Telethon (bot_yt_tl.py) - in alternativa ad aiogram, non serve insieme
+telethon>=1.46
+
+# Lettura del file .env (opzionale ma consigliata)
+python-dotenv>=1.0
